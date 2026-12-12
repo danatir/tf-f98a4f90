@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://*.googleusercontent.com https://tile.openstreetmap.org; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16191d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Toky-oh!</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#events" aria-label="Toky-oh!, events">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"><g class="cal"><rect x="3.5" y="6" width="25" height="23" rx="3.5"/><path d="M3.5 12h25M10.5 3.5v5M21.5 3.5v5"/></g><path class="torii" d="M8.5 16.2Q16 14.6 23.5 16.2M10.5 19.3h11M12.5 16v10M19.5 16v10M16 15.4v3.9"/></svg></span>
+      <span class="logo-text">Toky-oh!</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a data-tab="events" href="#events">Events</a>
+      <a data-tab="pogo" href="#pogo">Pokémon GO</a>
+      <a data-tab="shopping" href="#shopping">Shopping</a>
+      <a data-tab="places" href="#places">Places</a>
+      <a data-tab="map" href="#map">Map</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <div class="header-page">
+    <h1 id="page-title" class="page-title">Events</h1>
+    <p id="updated" class="updated" title="All times are Tokyo time">Loading…</p>
+  </div>
+  <div class="controls">
+    <div class="filter-wrap">
+      <button id="filter-btn" class="filter-btn" aria-expanded="false" aria-controls="filter-panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg>
+        <span>Filter</span><b id="filter-count" hidden></b>
+        <svg class="caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div id="filter-panel" class="filter-panel" hidden>
+        <div class="fp-group" id="fp-when"><h4>When</h4><div class="fp-options"></div></div>
+        <div class="fp-group" id="fp-area"><h4>Location</h4><div class="fp-options"></div></div>
+        <div class="fp-group" id="fp-type"><h4>Category</h4><div class="fp-options"></div></div>
+        <div class="fp-group" id="fp-more"><h4>Show</h4><div class="fp-options"></div></div>
+        <div class="fp-group" id="fp-q"><h4>Keywords</h4><input id="q" type="search" placeholder="Name, place, brand…" autocomplete="off" aria-label="Keywords"></div>
+        <div class="fp-foot"><button id="fp-reset" class="btn">Reset</button><button id="fp-done" class="btn primary">Done</button></div>
+      </div>
+    </div>
+  </div>
+  <div id="list" aria-live="polite"></div>
+  <div id="mapwrap"><div id="mapbox" class="mapbox" hidden></div><p id="map-count" class="map-count"></p></div>
+</main>
+<button id="top" class="to-top" aria-label="Back to top" hidden>↑</button>
+<div id="sheet" class="sheet" hidden>
+  <div class="scrim" data-close></div>
+  <article class="panel" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <button class="close" data-close aria-label="Close">×</button>
+    <div id="detail"></div>
+  </article>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

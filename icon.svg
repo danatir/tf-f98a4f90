@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>.cal{stroke:#1f3b4d}@media (prefers-color-scheme:dark){.cal{stroke:#e8eef3}}</style>
+<g class="cal" stroke-width="2.2"><rect x="3.5" y="6" width="25" height="23" rx="3.5"/><path d="M3.5 12h25M10.5 3.5v5M21.5 3.5v5"/></g>
+<g stroke="#e2463a" stroke-width="2.2"><path d="M8.5 16.2Q16 14.6 23.5 16.2M10.5 19.3h11M12.5 16v10M19.5 16v10M16 15.4v3.9"/></g>
+</svg>
